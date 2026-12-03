@@ -87,7 +87,7 @@
 }
 
 .project-links a:hover {
-  color: var(--text-strong);
+  color: var(--primary);
   transform: translateY(-2px);
 }
 
@@ -144,11 +144,11 @@
 .project-technologies span {
   padding: 4px 8px;
 
-  background: var(--chip);
-  border: 1px solid var(--border-chip);
+  background: var(--surface-hover);
+  border: 1px solid var(--primary-border);
   border-radius: 5px;
 
-  color: var(--text-secondary);
+  color: var(--primary);
   font-size: 10.5px;
 }
 
