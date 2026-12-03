@@ -5,8 +5,8 @@ type Theme = "dark" | "light";
 const STORAGE_KEY = "theme";
 
 const THEME_COLORS: Record<Theme, string> = {
-  dark: "#0a0a0f",
-  light: "#f6f6fb",
+  dark: "#0B1210",
+  light: "#F7FAF8",
 };
 
 function getInitialTheme(): Theme {

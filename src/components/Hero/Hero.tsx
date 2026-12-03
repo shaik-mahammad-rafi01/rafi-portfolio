@@ -53,9 +53,9 @@ function Hero() {
               y2="900"
               gradientUnits="userSpaceOnUse"
             >
-              <stop stopColor="#8B5CF6" stopOpacity="0" />
-              <stop offset="0.5" stopColor="#8B5CF6" stopOpacity="0.55" />
-              <stop offset="1" stopColor="#2563EB" stopOpacity="0" />
+              <stop stopColor="var(--primary)" stopOpacity="0" />
+              <stop offset="0.5" stopColor="var(--primary)" stopOpacity="0.55" />
+              <stop offset="1" stopColor="var(--primary-hover)" stopOpacity="0" />
             </linearGradient>
             <linearGradient
               id="heroLineTwo"
@@ -65,9 +65,9 @@ function Hero() {
               y2="0"
               gradientUnits="userSpaceOnUse"
             >
-              <stop stopColor="#2563EB" stopOpacity="0" />
-              <stop offset="0.5" stopColor="#2563EB" stopOpacity="0.45" />
-              <stop offset="1" stopColor="#8B5CF6" stopOpacity="0" />
+              <stop stopColor="var(--primary-hover)" stopOpacity="0" />
+              <stop offset="0.5" stopColor="var(--primary-hover)" stopOpacity="0.45" />
+              <stop offset="1" stopColor="var(--primary)" stopOpacity="0" />
             </linearGradient>
           </defs>
           <path

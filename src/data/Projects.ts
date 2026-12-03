@@ -54,7 +54,32 @@ export const projects: Project[] = [
       "Performed API testing using Postman",
       "Used Git for version control",
     ],
-    githubUrl: "https://github.com/shaik-mahammad-rafi01/everest-canteen-app.git",
+    githubUrl:
+      "https://github.com/shaik-mahammad-rafi01/everest-canteen-app.git",
+  },
+  {
+    title: "Book Mart",
+    description:
+      "A responsive online bookstore with authentication, protected routes, book search, cart and wishlist management, and a polished editorial shopping experience.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "React Router",
+      "HTML5",
+      "CSS3",
+      "REST APIs",
+      "MockAPI",
+      "LocalStorage",
+    ],
+    features: [
+      "Built a responsive bookstore interface using React and TypeScript",
+      "Implemented protected routes and persistent login sessions using LocalStorage",
+      "Integrated a REST API to fetch and display the book catalogue",
+      "Added search functionality by book title and author",
+      "Developed cart and wishlist management with quantity controls and order summary",
+      "Created dedicated book detail pages with fallback data handling",
+    ],
+    githubUrl: "",
   },
 
   {
@@ -75,6 +100,7 @@ export const projects: Project[] = [
       "Implemented database migrations and seeders",
       "Worked with AWS deployment concepts",
     ],
-    githubUrl: "https://github.com/shaik-mahammad-rafi01/task-management-aws.git",
+    githubUrl:
+      "https://github.com/shaik-mahammad-rafi01/task-management-aws.git",
   },
 ];
