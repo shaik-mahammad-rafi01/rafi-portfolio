@@ -83,24 +83,29 @@ export const projects: Project[] = [
   },
 
   {
-    title: "Task Management System",
+    title: "Taskora — Todo Management Application",
     description:
-      "A backend task management system providing RESTful APIs for user and task management with PostgreSQL database integration.",
+      "A full-stack todo management application with a responsive React interface, RESTful APIs for creating, reading, updating and deleting tasks, and persistent storage in PostgreSQL.",
     technologies: [
-      "Node.js",
+      "React.js",
       "TypeScript",
+      "Vite",
+      "Node.js",
       "Express.js",
       "PostgreSQL",
       "Sequelize",
-      "AWS",
+      "Render",
+      "Neon",
     ],
     features: [
-      "Developed RESTful APIs for user and task management",
-      "Integrated PostgreSQL using Sequelize ORM",
-      "Implemented database migrations and seeders",
-      "Worked with AWS deployment concepts",
+      "Developed RESTful APIs for creating, reading, updating and deleting tasks",
+      "Designed reusable React components and a responsive UI",
+      "Connected the frontend to the backend using the native Fetch API",
+      "Integrated PostgreSQL using Sequelize ORM for persistent storage",
+      "Deployed the frontend and backend on Render with a Neon PostgreSQL database",
     ],
+
     githubUrl:
-      "https://github.com/shaik-mahammad-rafi01/task-management-aws.git",
+      "https://github.com/shaik-mahammad-rafi01/taskora-todo-application.git",
   },
 ];
