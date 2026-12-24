@@ -1,5 +1,6 @@
 import { ArrowUp } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "../icons";
+import { contact } from "../../data/Contact";
 import "./Footer.css";
 
 function Footer() {
@@ -22,19 +23,17 @@ function Footer() {
             </p>
           </div>
 
-          <nav className="footer-nav">
-            <a href="#home">Home</a>
+          <nav className="footer-nav" aria-label="Footer navigation">
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
-            <a href="#certifications">Certifications</a>
             <a href="#contact">Contact</a>
           </nav>
 
           <div className="footer-socials">
             <a
-              href="YOUR_GITHUB_URL"
+              href={contact.github}
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
@@ -43,7 +42,7 @@ function Footer() {
             </a>
 
             <a
-              href="YOUR_LINKEDIN_URL"
+              href={contact.linkedin}
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
@@ -57,7 +56,7 @@ function Footer() {
         <div className="footer-bottom">
 
           <p>
-            © {currentYear} Mahammad Rafi Shaik. All rights reserved.
+            © {currentYear} Shaik Mahammad Rafi. All rights reserved.
           </p>
 
           <a href="#home" className="back-to-top">

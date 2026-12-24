@@ -142,6 +142,11 @@ function Hero() {
 
       <div className="hero-container">
         <div className="hero-content">
+          <div className="hero-status">
+            <span className="hero-status-dot" aria-hidden="true" />
+            <span>Available for Full Stack &amp; React Native roles</span>
+          </div>
+
           <p className="hero-greeting">Hi, I&apos;m</p>
 
           <h1 className="hero-title">

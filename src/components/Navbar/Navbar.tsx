@@ -4,13 +4,10 @@ import { useTheme } from "../../hooks/useTheme";
 import "./Navbar.css";
 
 const NAV_LINKS = [
-  { id: "home", href: "#home", label: "Home" },
   { id: "about", href: "#about", label: "About" },
-  { id: "projects", href: "#projects", label: "Projects" },
-  { id: "credentials", href: "#credentials", label: "Credentials" },
   { id: "skills", href: "#skills", label: "Skills" },
   { id: "experience", href: "#experience", label: "Experience" },
-  { id: "education", href: "#education", label: "Education" },
+  { id: "projects", href: "#projects", label: "Projects" },
   { id: "contact", href: "#contact", label: "Contact" },
 ];
 

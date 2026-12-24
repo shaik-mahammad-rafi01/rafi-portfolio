@@ -1,4 +1,4 @@
-import { Award } from "lucide-react";
+import { Award, ExternalLink } from "lucide-react";
 import { certifications } from "../../data/Certifications";
 import "./Certifications.css";
 
@@ -29,9 +29,24 @@ function Certifications() {
                   {certification.issuer} · {certification.date}
                 </p>
 
-                <span className="certification-id">
-                  Credential ID: #{certification.credentialId}
-                </span>
+                <div className="certification-footer">
+                  <span className="certification-id">
+                    Credential ID: #{certification.credentialId}
+                  </span>
+
+                  {certification.credentialUrl && (
+                    <a
+                      href={certification.credentialUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="certification-verify"
+                      aria-label={`Verify ${certification.title}`}
+                    >
+                      <span>Verify</span>
+                      <ExternalLink size={13} aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}

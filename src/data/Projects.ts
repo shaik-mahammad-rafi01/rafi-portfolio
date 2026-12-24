@@ -1,5 +1,8 @@
+export type ProjectCategory = "Full Stack" | "Mobile" | "Frontend";
+
 export interface Project {
   title: string;
+  category: ProjectCategory;
   description: string;
   technologies: string[];
   features: string[];
@@ -10,6 +13,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: "Keep-In-Touch",
+    category: "Mobile",
     description:
       "A real-time messaging application with authentication, messaging, calling, notifications, and status updates.",
     technologies: [
@@ -36,6 +40,7 @@ export const projects: Project[] = [
 
   {
     title: "Everest Canteen Application",
+    category: "Mobile",
     description:
       "A canteen management mobile application with authentication, role-based access, and backend API integration.",
     technologies: [
@@ -59,6 +64,7 @@ export const projects: Project[] = [
   },
   {
     title: "Book Mart",
+    category: "Frontend",
     description:
       "A responsive online bookstore with authentication, protected routes, book search, cart and wishlist management, and a polished editorial shopping experience.",
     technologies: [
@@ -84,6 +90,7 @@ export const projects: Project[] = [
 
   {
     title: "Taskora — Todo Management Application",
+    category: "Full Stack",
     description:
       "A full-stack todo management application with a responsive React interface, RESTful APIs for creating, reading, updating and deleting tasks, and persistent storage in PostgreSQL.",
     technologies: [
