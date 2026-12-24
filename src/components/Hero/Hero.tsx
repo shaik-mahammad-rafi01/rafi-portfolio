@@ -1,4 +1,4 @@
-import { type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { ArrowRight, Mail } from "lucide-react";
 import HeroCutout from "../../Assets/Hero-cutout.png";
 import { contact } from "../../data/Contact";
@@ -15,6 +15,17 @@ import {
 } from "../icons";
 import "./Hero.css";
 
+const ROLES = [
+  "FRONTEND DEVELOPER",
+  "BACKEND DEVELOPER",
+  "FULL STACK DEVELOPER",
+];
+
+const TYPE_DELAY = 85;
+const DELETE_DELAY = 45;
+const HOLD_DELAY = 1600;
+const RESTART_DELAY = 350;
+
 const TECHNOLOGIES = [
   { label: "React.js", icon: ReactIcon, color: "#61DAFB" },
   { label: "Node.js", icon: NodeJsIcon, color: "#83CD29" },
@@ -27,6 +38,47 @@ const TECHNOLOGIES = [
 ];
 
 function Hero() {
+  const [roleIndex, setRoleIndex] = useState(0);
+  const [charCount, setCharCount] = useState(0);
+  const [isDeleting, setIsDeleting] = useState(false);
+
+  const prefersReducedMotion =
+    typeof window !== "undefined" &&
+    typeof window.matchMedia === "function" &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  useEffect(() => {
+    if (prefersReducedMotion) return;
+
+    const currentRole = ROLES[roleIndex];
+    const isHolding = !isDeleting && charCount === currentRole.length;
+    const isRestarting = isDeleting && charCount === 0;
+    const delay = isHolding
+      ? HOLD_DELAY
+      : isRestarting
+      ? RESTART_DELAY
+      : isDeleting
+      ? DELETE_DELAY
+      : TYPE_DELAY;
+
+    const timer = window.setTimeout(() => {
+      if (isHolding) {
+        setIsDeleting(true);
+      } else if (isRestarting) {
+        setIsDeleting(false);
+        setRoleIndex((prev) => (prev + 1) % ROLES.length);
+      } else {
+        setCharCount((prev) => prev + (isDeleting ? -1 : 1));
+      }
+    }, delay);
+
+    return () => window.clearTimeout(timer);
+  }, [roleIndex, charCount, isDeleting, prefersReducedMotion]);
+
+  const displayedRole = prefersReducedMotion
+    ? ROLES[0]
+    : ROLES[roleIndex].slice(0, charCount);
+
   return (
     <section id="home" className="hero">
       <div className="hero-backdrop" aria-hidden="true">
@@ -96,8 +148,14 @@ function Hero() {
             Shaik Mahammad <span className="hero-title-accent">Rafi</span>
           </h1>
 
-          <p className="hero-role">
-            FULL STACK <span className="hero-role-accent">DEVELOPER</span>
+          <p
+            className="hero-role"
+            aria-label="Frontend Developer, Backend Developer, Full Stack Developer"
+          >
+            <span className="hero-role-type" aria-hidden="true">
+              <span className="hero-role-accent">{displayedRole}</span>
+              <span className="hero-role-cursor" />
+            </span>
           </p>
 
           <p className="hero-description">
